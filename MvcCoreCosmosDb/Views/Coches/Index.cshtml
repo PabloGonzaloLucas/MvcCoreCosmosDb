@@ -1,0 +1,21 @@
+﻿<h1 style="color:blue">
+    Azure Cosmos Db
+</h1>
+<p style="color:red">
+    Creamos los recursos de Cosmos solamente una vez
+</p>
+
+<a asp-controller="Coches"
+asp-action="Create">
+Crear
+</a>
+
+<form method="post">
+    <button name="accion" value="" class="btn btn-outline-danger">
+        Create database y container
+    </button>
+</form>
+
+<h2 style="color:blue">
+    @ViewBag.MENSAJE
+</h2>
